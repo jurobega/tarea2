@@ -1,0 +1,19 @@
+{
+    "name": "juan/tarea2",
+    "description": "tarea2",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Juan Antonio",
+            "email": "jurobega2@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6",
+        "fakerphp/faker": "^1.24"
+    }
+}
